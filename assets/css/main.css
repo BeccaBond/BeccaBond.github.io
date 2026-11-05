@@ -541,7 +541,7 @@ input[type="button"],
 	padding: 1.25em 3em;
 	display: flex;
 	align-items: center;
-	background: rgba(22, 34, 44, 0.35);
+	background: rgba(24, 37, 48, 0.35);
 	backdrop-filter: blur(10px);
 	-webkit-backdrop-filter: blur(10px);
 	border-bottom: 1px solid rgba(255, 255, 255, 0.07);
