@@ -1,0 +1,176 @@
+<!DOCTYPE HTML>
+<html>
+    <head>
+        <title>RC Moth Ornithopter – Becca Bond</title>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+        <link rel="stylesheet" href="/assets/css/main.css" />
+    </head>
+    <body class="is-preload">
+        <nav id="navbar">
+            <div class="nav-inner">
+                <a href="/" class="nav-logo">Becca Bond</a>
+                <ul class="nav-links">
+                    <li><a href="/">Home</a></li>
+                    <li><a href="/resume">Resume</a></li>
+                    <li><a href="/projects">Projects</a></li>
+                    <li><a href="/contact">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+        <header id="header" class="project-header">
+            <img src="/images/projects/moth/butterfly_header.jpg" class="header-bg" alt="" />
+            <div class="header-overlay"></div>
+            <div class="inner">
+                <h1>RC Moth Ornithopter</h1>
+            </div>
+        </header>
+
+        <main id="main" class="project-main">
+
+            <section class="proj-section" id="proj-intro">
+                <h2 class="proj-section-title">Summary</h2>
+                <div class="proj-flex-row" style="--text-col: .85fr; --media-col: 1.15fr;">
+                    <div>
+                        <p class="proj-text">I worked with a team of four other students to design and build a <strong>moth-inspired ornithopter</strong> with the goal of self-sustained, remote-controlled flight. 
+                            As a mechanical lead, I focused on designing and fabricating the wings, and optimizing the moth’s flight based on kinematic parameters. 
+                            I found this project exciting because I had little prior experience with aerodynamics, let alone flapping insect flight, so I learned a lot in the process of making the moth fly.</p>
+
+                        <h2 class="proj-subsection-title">Key skills utilized:</h2>
+                        <ul class="col-list-moth">
+                            <li>Rapid prototyping and iteration</li>
+                            <li>Design optimization and lightweighting</li>
+                            <li>Model derivation and experimental validation</li>
+                            <li>Teaming and cooperation</li>
+                        </ul>
+
+                        <h2 class="proj-subsection-title">Jump to:</h2>
+                        <ul class="col-list-moth">
+                            <li><a href="#proj-wings">Wing Design, Fabrication and Iteration</a></li>
+                            <li><a href="#proj-lift">Lift Generation and Optimization</a></li>
+                            <li><a href="#proj-reflection">Reflection</a></li>
+                        </ul>
+
+                        <h2 class="proj-subsection-title">Links:</h2>
+                        <ul class="col-list-moth">
+                            <li><a href="https://olincollege.github.io/pie-2026/len-green-moth/website.html#/" target="_blank">Full Project Website</a></li>
+                            <li><a href="/files/MothLiftAnalysis.pdf" target="_blank">Lift Analysis Paper (PDF)</a></li>
+                            <li><a href="https://github.com/florence-hui/Len-Green-Moth" target="_blank">Source Code Repository</a></li>
+                        </ul>
+                    </div>
+                    <div class="media-grid" style="--cols: 1;">
+                        <img src="/images/projects/moth/moth-complete.jpg" class="proj-img-moth-1" alt="Completed moth" />
+                        <video class="proj-img-moth-2" autoplay muted loop controls><source src="/images/projects/moth/flight-demo.mp4" type="video/mp4"></video>
+                    </div>
+                </div>
+            </section>
+
+            <section class="proj-section" id="proj-wings" style="scroll-margin-top: 5em;">
+                <h2 class="proj-section-title">Wing Design, Fabrication and Iteration</h2>
+                <div class="proj-flex-row" style="--text-col: .85fr; --media-col: 1.15fr;">
+                    <div>
+                        <p class="proj-text">In designing the moth’s wings, my primary goal was to <strong>maintain the lightest weight possible</strong>. Together with my teammate Zion, who designed the moth’s body and electronics housing, we kept the moth at a mere <strong>70 grams</strong> by using lightweight materials (PLA, carbon fiber, and plastic bags) and minimizing the amount of material used on each part. Designing the moth was an interesting optimization problem that challenged us to meet the moth’s functional needs while maintaining its lightweightedness.</p>
+                        <p class="proj-text">To design the wings, I <strong>traced a real-life wing image</strong> with a spline curve, then added construction lines in CAD where I would place <strong>supportive carbon-fiber spars, akin to wing</strong> <strong>veins</strong>. I placed the spars at structurally strategic locations such as the uppermost and rightmost tangents to the wing.</p>
+                    </div>
+                    <div class="media-grid" style="--cols: 1;">
+                        <img src="/images/projects/moth/wing-cad.png" class="proj-img-moth-3" alt="CAD wing drawing" />
+                    </div>
+                </div>
+                <div class="proj-flex-row" style="--text-col: .85fr; --media-col: 1.15fr;">
+                    <div>
+                        <p class="proj-text">At the spars’ intersection, I designed a <strong>lightweight PLA mount</strong> to hold the spars and mount the wing onto the servo horn. My early iterations of the mount focused on tight tolerances and correct spar angles, and my final iterations focused on lightweightedness.</p>
+                    </div>
+                    <div class="media-grid" style="--cols: 2;">
+                        <img src="/images/projects/moth/mount-iterations.jpg" class="proj-img-moth-3" alt="Mount iterations" />
+                        <img src="/images/projects/moth/mount-cad.png" class="proj-img-moth-3" alt="CAD final mount" />
+                    </div>
+                </div>
+                <div class="proj-flex-row" style="--text-col: .85fr; --media-col: 1.15fr;">
+                    <div>
+                        <p class="proj-text">I manufactured the wings out of <strong>lightweight compost bags (PBAT)</strong> fastened across the carbon fiber rods. I also tried making wings out of 3M plastic and ripstop nylon fabric: the 3M plastic was lightweight but difficult to source in reasonable amounts, and the nylon fabric was durable but several grams heavier than the plastics. I also considered plastic garbage bags, produce bags, and saran wrap before settling on the compost bags for their superior durability. Plus, the green compost bags matched our lunar moth color theme.</p>
+                        <p class="proj-text">I also iterated on the wings’ size. I made the first wing 40cm across, which was far too large for the servos to handle. After further research on existing bionic butterflies, I decided to make the next two wing iterations 26cm across (these were the 3M and nylon pairs of wings). The servos were able to flap these and our moth generated visible lift, but wasn’t able to sustain flight for even short distances. After experimenting with these wings on the test stand and in flight tests and not achieving satisfactory results, I decided to increase the wingspan to <strong>30cm</strong> for our final pair of wings.</p>
+                    </div>
+                    <div class="media-grid" style="--cols: 1;">
+                        <img src="/images/projects/moth/wing-materials.jpg" class="proj-img-moth-3" alt="3 wing materials" />
+                    </div>
+                </div>
+            </section>
+
+            <section class="proj-section" id="proj-lift" style="scroll-margin-top: 5em;">
+                <h2 class="proj-section-title">Lift Generation and Optimization</h2>
+                <div class="proj-flex-row" style="--text-col: 1fr; --media-col: 1fr;">
+                    <div>
+                        <p class="proj-text">The wings are mounted onto two servos and create translational lift by flapping. To create rotational lift, I oriented the axis of rotation toward the leading edge of the forewing rather than straight perpendicular to the body, which makes the forewing lead the hindwing in rotational motion. Additionally, I cut the wing membrane between the forewing and hindwing to make the wings flexible and mimic the coupling mechanisms on real moth wings that let the wings rotate.</p>
+                        <p class="proj-text">Together with my teammates Eric and Zion, <strong>we analyzed the moth’s translational lift based on</strong> <strong>four flight parameters: flapping frequency, flapping amplitude, wing mid-position angle,</strong> <strong>and pitch angle.</strong> 
+                            We created a model in conjunction with our Thermal-fluids class and derived a governing lift equation based on the research of Liu et al (source). 
+                            We then ran experiments on the test stand to measure the moth’s vertical lift at different parameter values and compared our results to our model’s predictions. 
+                            We found that the moth generates the greatest lift at high flapping amplitudes and at frequencies between 3 Hz and 5 Hz. 
+                            We also found that a neutral angle between 5 and 15 degrees led to the greatest difference in the magnitude of lift generated on the downstroke vs. on the upstroke. 
+                            Read our full paper on our lift analysis <a href="/files/MothLiftAnalysis.pdf" target="_blank">here</a>.</p>
+                    </div>
+                    <div class="media-grid" style="--cols: 1;">
+                        <img src="/images/projects/moth/test-stand.jpg" class="proj-img-moth-3" alt="Test stand setup" />
+                    </div>
+                </div>
+
+            <div class="media-grid plot-row" style="--cols: 2;">
+                <img src="/images/projects/moth/lift-surface.png" alt="Lift surface plot" />
+                <img src="/images/projects/moth/mid-pos-angle.png" alt="Mid-position angle plot" />
+            </div>
+
+            <section class="proj-section" id="proj-lift" style="scroll-margin-top: 5em;">
+                <h2 class="proj-section-title">Lift Generation and Optimization</h2>
+                <div class="proj-flex-row" style="--text-col: 1.4fr; --media-col: .6fr;">
+                    <div>
+                        <p class="proj-text">Finally, based on the parameter ranges that we found in our experiments, we tested parameters in real flight tests and observed the moth’s flight performance. <strong>For three days straight, we</strong> <strong>experimented with different combinations of parameters and attempted to understand each</strong> <strong>combination’s effect on the moth’s flight.</strong> Finally, we found a set of parameters that generated the most stable, sustained flight: 90° (maximum) amplitude, 15° neutral angle, 4.8 hz overall flapping frequency, and a 4:5 downstroke-to-upstroke frequency ratio.</p>
+                        <p class="proj-text">One of our biggest takeaways from our flight tests was that flapping amplitude has a greater effect than frequency on stable flight. To increase the amplitude of the downstroke without doing the same for the upstroke, we set a high upstroke-to-downstroke frequency ratio and a high overall frequency. This increased the downstroke’s amplitude and effectively prevented the upstroke from reaching its full amplitude, without greatly decreasing the moth’s overall flapping frequency.</p>
+                        <p class="proj-text">On demo day, we achieved <strong>22 feet</strong> of controlled descent. While our moth never achieved sustained, horizontal flight, we were satisfied that we had optimized our body design and lift generation to achieve the most stable flight for this distance.</p>
+                </div>
+                    <div class="media-grid" style="--cols: 1;">
+                        <video class="proj-img-moth-4" autoplay muted loop controls><source src="/images/projects/moth/flight-tests.mp4" type="video/mp4"></video>
+                    </div>
+                </div>
+            </section>
+
+            <section class="proj-section" id="proj-reflection" style="scroll-margin-top: 5em;">
+                <h2 class="proj-section-title">Reflection</h2>
+                <div class="proj-flex-row" style="--text-col: 1fr; --media-col: 1fr;">
+                    <div>
+                        <p class="proj-text">In the early stages of wing fabrication, when my workspace was covered with plastic bags, super glue and carbon fiber rods, I wondered if our project was too arts-and-crafts to be taken seriously. 
+                            As the project evolved, however, I became captivated by our flapping flight analysis and optimization. 
+                            It was intriguing that we could derive a set of equations to model a moth’s translational lift based on its flight parameters and wing geometry; 
+                            it was especially cool when the governing equations crossed paths with our learnings about external flow in our thermal- fluids course. 
+                            It was even more exciting to validate our model with real force measurements from our ornithopter on the test stand, comparing our model’s predictions with our experimental results and interpreting any discrepancies. 
+                            Finally, it was rewarding to apply our findings to our ornithopter and make it fly.</p>
+                        <p class="proj-text">This project sparked my curiosity about flapping wing aerodynamics, a topic I wouldn’t have otherwise probed, and I’m grateful to have taken the learning journey. 
+                            The journey also helped me define what it means to be a mechanical engineer. 
+                            We don’t just CAD and fab things; we learn how things work, model and test intriguing phenomena, and create based on our ever-new understanding of the world. 
+                            As a MechE in a world as wide as ours, I’m so excited to spread my wings and explore.</p>
+                    </div>
+                    <div class="media-grid" style="--cols: 1;">
+                        <img src="/images/projects/moth/me-butterfly.jpeg" class="proj-img-moth-1" alt="Me with butterfly" />
+                    </div>
+                </div>
+            </section>
+
+
+            <section class="proj-section" id="proj-paper">
+                <h2 class="proj-section-title">Lift Analysis Paper</h2>
+                <iframe src="/files/MothLiftAnalysis.pdf" class="proj-pdf"></iframe>
+                <a href="/files/MothLiftAnalysis.pdf" target="_blank" class="btn-download pdf-mobile-link">View PDF ↗</a>
+            </section>
+
+        </main>
+
+        <div class="proj-back-bar">
+            <a href="/projects/" class="btn-download">All Projects</a>
+        </div>
+        <footer id="footer">
+            <nav class="footer-nav">
+                <a href="/projects/FISHKEEPING/">← Previous Project</a>
+                <a href="/projects/VTOL/">Next Project →</a>
+            </nav>
+            <p class="footer-copyright">&copy; 2026 Becca Bond</p>
+        </footer>
+    </body>
+</html>
