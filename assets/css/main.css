@@ -1591,3 +1591,45 @@ input[type="button"],
 	}
 
 }
+
+/* ===== Moth project page: half screen and mobile ===== */
+/* :has() limits these rules to the page that uses the moth image classes */
+@media screen and (max-width: 980px) {
+    #main:has(.proj-img-moth-1) .proj-flex-row {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 1em;
+        margin-bottom: 2em;
+    }
+
+    #main:has(.proj-img-moth-1) .proj-text,
+    #main:has(.proj-img-moth-1) .col-list-moth {
+        margin-right: 0;
+    }
+
+    /* remove the desktop offsets so media sits centered */
+    #main:has(.proj-img-moth-1) .media-grid :is(img, video) {
+        width: 100%;
+        margin: 0 auto;
+    }
+
+    /* single images and videos: centered, not full width */
+    #main:has(.proj-img-moth-1) .proj-flex-row .media-grid[style*="--cols: 1"] > :is(img, video) {
+        width: 75%;
+    }
+
+    /* summary media above the text, like your other project pages */
+    #main:has(.proj-img-moth-1) #proj-intro .media-grid {
+        order: -1;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    #main:has(.proj-img-moth-1) .proj-flex-row .media-grid[style*="--cols: 1"] > :is(img, video) {
+        width: 100%;
+    }
+
+    /* two-up mount photos and plots stack */
+    #main:has(.proj-img-moth-1) .media-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
