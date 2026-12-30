@@ -820,6 +820,12 @@ input[type="button"],
 	margin-bottom: 1.2em;
 }
 
+.section-text-1 {
+	font-size: 1.2em;
+	text-align: left;
+	margin-bottom: .1em;
+}
+
 .home-intro-grid {
 	display: grid;
 	grid-template-columns: 1.05fr 1fr;
@@ -936,14 +942,14 @@ input[type="button"],
 .proj-section-title {
 	font-size: 1.6em;
 	color: #1f1815;
-	margin-bottom: 1em;
+	margin-bottom: .5em;
 }
 
 .proj-subsection-title {
 	font-size: 1.2em;
 	color: #1f1815;
-	margin-top: 1.5em;
-	margin-bottom: 0.5em;
+	margin-top: 1em;
+	margin-bottom: 0.3em;
 }
 
 .proj-cols-intro {
@@ -1087,7 +1093,7 @@ input[type="button"],
 	list-style-position: inside;
 	list-style: disc;
 	padding-left: 1.2em;
-	margin-bottom: 1.5em;
+	margin-bottom: 1.2em;
 	margin-right: -10em;
 	font-size: 1.1em;
 }
@@ -1146,7 +1152,7 @@ input[type="button"],
 	display: block;
 	margin-bottom: 1em;
 	margin-left: 2em;
-	margin-top: -3.5em;
+	margin-top: -2.55em;
 }
 
 .proj-img-moth-2 {
@@ -1154,7 +1160,7 @@ input[type="button"],
 	display: block;
 	margin-bottom: 1em;
 	margin-left: 2em;
-	margin-top: -.5em;
+	margin-top: 0em;
 }
 
 .proj-img-moth-3 {
@@ -1171,6 +1177,15 @@ input[type="button"],
 	margin-bottom: 1em;
 	margin-left: 2em;
 	margin-top: -3.5em;
+}
+
+.proj-img-moth-0 {
+	width: 95%;
+	display: block;
+	margin-bottom: 0em;
+	margin-left: 0em;
+	margin-top: 0em;
+	border-radius: 0.35em;
 }
 
 .proj-img-aero {
@@ -1632,4 +1647,55 @@ input[type="button"],
     #main:has(.proj-img-moth-1) .media-grid {
         grid-template-columns: minmax(0, 1fr);
     }
+}
+
+
+/* ===== Homepage About section ===== */
+#about {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding-top: 4em;
+    text-align: left;
+}
+
+.about-intro {
+    display: grid;
+    grid-template-columns: var(--pic-size) 1fr;
+    gap: 3em;
+    align-items: center;
+    margin-bottom: 2em;
+}
+
+.about-pic {
+    width: 70%;
+    border-radius: 50%;
+    object-fit: cover;                  
+    object-position: center;   
+	margin-top: 2em;       
+}
+
+.about-wide {
+    display: block;
+    width: 80%;
+    margin: 0 auto 3em;
+    border-radius: 0.35em;
+}
+
+.about-lists {
+    display: grid;
+    grid-template-columns: 1.2fr 1.25fr .55fr;
+    gap: 1em;
+	margin-top: -2.5em;
+}
+
+.about-list-title {
+    color: #1f1815;
+    margin-bottom: 0.5em;
+}
+
+@media screen and (max-width: 600px) {
+    .about-intro,
+    .about-lists { grid-template-columns: 1fr; }
+    .about-pic { justify-self: center; }
+    .about-wide { width: 100%; }
 }

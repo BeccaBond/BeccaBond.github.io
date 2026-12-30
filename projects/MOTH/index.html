@@ -33,8 +33,8 @@
                 <div class="proj-flex-row" style="--text-col: .85fr; --media-col: 1.15fr;">
                     <div>
                         <p class="proj-text">I worked with a team of four other students to design and build a <strong>moth-inspired ornithopter</strong> with the goal of self-sustained, remote-controlled flight. 
-                            As a mechanical lead, I focused on designing and fabricating the wings, and optimizing the moth’s flight based on kinematic parameters. 
-                            I found this project exciting because I had little prior experience with aerodynamics, let alone flapping insect flight, so I learned a lot in the process of making the moth fly.</p>
+                            As a mechanical lead, I focused on designing and fabricating the wings and optimizing the moth’s flight based on kinematic parameters. 
+                            I found this project intriguing because I had little prior experience with aerodynamics, let alone flapping insect flight, so I learned a lot in the process of making the moth fly.</p>
 
                         <h2 class="proj-subsection-title">Key skills utilized:</h2>
                         <ul class="col-list-moth">
@@ -46,8 +46,9 @@
 
                         <h2 class="proj-subsection-title">Jump to:</h2>
                         <ul class="col-list-moth">
-                            <li><a href="#proj-wings">Wing Design, Fabrication and Iteration</a></li>
-                            <li><a href="#proj-lift">Lift Generation and Optimization</a></li>
+                            <li><a href="#proj-wings">Wing Design, Fabrication and Iterations</a></li>
+                            <li><a href="#proj-lift">Lift Generation and Analysis</a></li>
+                            <li><a href="#proj-tests">Flight Tests and Optimization</a></li>
                             <li><a href="#proj-reflection">Reflection</a></li>
                         </ul>
 
@@ -57,6 +58,9 @@
                             <li><a href="/files/MothLiftAnalysis.pdf" target="_blank">Lift Analysis Paper (PDF)</a></li>
                             <li><a href="https://github.com/florence-hui/Len-Green-Moth" target="_blank">Source Code Repository</a></li>
                         </ul>
+
+                        <img src="/images/projects/moth/team-lengreen.jpeg" class="proj-img-moth-0" alt="Completed moth" />
+
                     </div>
                     <div class="media-grid" style="--cols: 1;">
                         <img src="/images/projects/moth/moth-complete.jpg" class="proj-img-moth-1" alt="Completed moth" />
@@ -66,7 +70,7 @@
             </section>
 
             <section class="proj-section" id="proj-wings" style="scroll-margin-top: 5em;">
-                <h2 class="proj-section-title">Wing Design, Fabrication and Iteration</h2>
+                <h2 class="proj-section-title">Wing Design, Fabrication and Iterations</h2>
                 <div class="proj-flex-row" style="--text-col: .85fr; --media-col: 1.15fr;">
                     <div>
                         <p class="proj-text">In designing the moth’s wings, my primary goal was to <strong>maintain the lightest weight possible</strong>. Together with my teammate Zion, who designed the moth’s body and electronics housing, we kept the moth at a mere <strong>70 grams</strong> by using lightweight materials (PLA, carbon fiber, and plastic bags) and minimizing the amount of material used on each part. Designing the moth was an interesting optimization problem that challenged us to meet the moth’s functional needs while maintaining its lightweightedness.</p>
@@ -97,7 +101,7 @@
             </section>
 
             <section class="proj-section" id="proj-lift" style="scroll-margin-top: 5em;">
-                <h2 class="proj-section-title">Lift Generation and Optimization</h2>
+                <h2 class="proj-section-title">Lift Generation and Analysis</h2>
                 <div class="proj-flex-row" style="--text-col: 1fr; --media-col: 1fr;">
                     <div>
                         <p class="proj-text">The wings are mounted onto two servos and create translational lift by flapping. To create rotational lift, I oriented the axis of rotation toward the leading edge of the forewing rather than straight perpendicular to the body, which makes the forewing lead the hindwing in rotational motion. Additionally, I cut the wing membrane between the forewing and hindwing to make the wings flexible and mimic the coupling mechanisms on real moth wings that let the wings rotate.</p>
@@ -118,11 +122,13 @@
                 <img src="/images/projects/moth/mid-pos-angle.png" alt="Mid-position angle plot" />
             </div>
 
-            <section class="proj-section" id="proj-lift" style="scroll-margin-top: 5em;">
-                <h2 class="proj-section-title">Lift Generation and Optimization</h2>
+            <section class="proj-section" id="proj-tests" style="scroll-margin-top: 5em;">
+                <h2 class="proj-section-title">Flight Tests and Optimization</h2>
                 <div class="proj-flex-row" style="--text-col: 1.4fr; --media-col: .6fr;">
                     <div>
-                        <p class="proj-text">Finally, based on the parameter ranges that we found in our experiments, we tested parameters in real flight tests and observed the moth’s flight performance. <strong>For three days straight, we</strong> <strong>experimented with different combinations of parameters and attempted to understand each</strong> <strong>combination’s effect on the moth’s flight.</strong> Finally, we found a set of parameters that generated the most stable, sustained flight: 90° (maximum) amplitude, 15° neutral angle, 4.8 hz overall flapping frequency, and a 4:5 downstroke-to-upstroke frequency ratio.</p>
+                        <p class="proj-text">Finally, based on the parameter ranges that we found in our experiments, we tested parameters in real flight tests and observed the moth’s flight performance. 
+                            <strong>For three days straight, we</strong> <strong>experimented with different combinations of parameters and attempted to understand the effect of each</strong> <strong>combination on the moth’s flight.</strong> 
+                            Finally, we found a set of parameters that generated the most stable, sustained flight: 90° (maximum) amplitude, 15° neutral angle, 4.8 hz overall flapping frequency, and a 4:5 downstroke-to-upstroke frequency ratio.</p>
                         <p class="proj-text">One of our biggest takeaways from our flight tests was that flapping amplitude has a greater effect than frequency on stable flight. To increase the amplitude of the downstroke without doing the same for the upstroke, we set a high upstroke-to-downstroke frequency ratio and a high overall frequency. This increased the downstroke’s amplitude and effectively prevented the upstroke from reaching its full amplitude, without greatly decreasing the moth’s overall flapping frequency.</p>
                         <p class="proj-text">On demo day, we achieved <strong>22 feet</strong> of controlled descent. While our moth never achieved sustained, horizontal flight, we were satisfied that we had optimized our body design and lift generation to achieve the most stable flight for this distance.</p>
                 </div>
@@ -143,8 +149,8 @@
                             It was even more exciting to validate our model with real force measurements from our ornithopter on the test stand, comparing our model’s predictions with our experimental results and interpreting any discrepancies. 
                             Finally, it was rewarding to apply our findings to our ornithopter and make it fly.</p>
                         <p class="proj-text">This project sparked my curiosity about flapping wing aerodynamics, a topic I wouldn’t have otherwise probed, and I’m grateful to have taken the learning journey. 
-                            The journey also helped me define what it means to be a mechanical engineer. 
-                            We don’t just CAD and fab things; we learn how things work, model and test intriguing phenomena, and create based on our ever-new understanding of the world. 
+                            The journey also helped me define what it means to be a mechanical engineer: 
+                            we learn how things work, model and test intriguing phenomena, and create based on our ever-new understanding of the world. 
                             As a MechE in a world as wide as ours, I’m so excited to spread my wings and explore.</p>
                     </div>
                     <div class="media-grid" style="--cols: 1;">
